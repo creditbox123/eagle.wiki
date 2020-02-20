@@ -1,0 +1,1 @@
+[Privacy Policy](https://jeanwallet.dpage.io/privacy-policy) | [Terms of Use](https://jeanwallet.dpage.io/consultant)
